@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.32](https://github.com/statnett/k3a-topic-terminator/compare/v0.1.31...v0.1.32) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency org.springframework.boot:spring-boot-starter-parent to v4.2.1 ([#291](https://github.com/statnett/k3a-topic-terminator/issues/291)) ([c99ea71](https://github.com/statnett/k3a-topic-terminator/commit/c99ea71fae5501df9ee0aa3e2de4e9e8b3111129))
+
 ## [0.1.31](https://github.com/statnett/k3a-topic-terminator/compare/v0.1.30...v0.1.31) (2026-11-20)
 
 
